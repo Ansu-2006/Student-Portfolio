@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Ansh Purohit about projects, opportunities, or technology.">
+  <title>Contact | Ansh Purohit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="light">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Ansh Purohit home"><span class="brand-mark">AP</span><span>Ansh Purohit<span class="brand-dot">.</span></span></a>
+      <ul class="nav-links">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="projects.html">Projects</a></li>
+        <li><a class="nav-link" href="about.html#certificates">Certificates</a></li>
+        <li><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle dark or light mode"><span class="theme-icon" aria-hidden="true">◐</span></button>
+        <a class="nav-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-main">
+    <section class="page-heading">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h1>Have something<br><span class="accent-text">in mind?</span></h1>
+      <p class="page-lede">I’d love to hear from you. Send a note about a project, opportunity, or just to say hello.</p>
+    </section>
+
+    <section class="contact-grid">
+      <div class="contact-details">
+        <article class="contact-prompt">
+          <span class="card-kicker">LET’S MAKE SOMETHING GOOD</span>
+          <h2>Good conversations<br>start here.</h2>
+          <p>Use the form or reach out through the contact details below. I’ll get back to you as soon as I can.</p>
+        </article>
+        <div class="contact-method"><span class="contact-icon" aria-hidden="true">@</span><div><span class="meta-label">EMAIL</span><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anshpurohit1308%40gmail.com" target="_blank" rel="noopener noreferrer">anshpurohit1308@gmail.com</a></div></div>
+        <div class="contact-method"><span class="contact-icon" aria-hidden="true">↗</span><div><span class="meta-label">LOCATION</span><span>Ahmedabad, Gujarat, India</span></div></div>
+        <div class="social-links"><span class="meta-label">FIND ME ONLINE</span><a href="https://www.linkedin.com/in/ansh-purohit-3144b3316" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/Ansu-2006" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+
+      <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="honeypot"><label>Leave this field empty: <input name="bot-field"></label></p>
+        <div class="form-heading"><h2>Send a message</h2><p>All fields are required.</p></div>
+        <div class="form-row">
+          <div class="form-field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required></div>
+          <div class="form-field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        </div>
+        <div class="form-field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What’s this about?" required></div>
+        <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea></div>
+        <button class="button button-primary submit-button" type="submit">Send message <span aria-hidden="true">↗</span></button>
+        <p class="form-note" id="form-note">Send us your thoughts.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Ansh Purohit. Made with care.</p>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anshpurohit1308%40gmail.com" target="_blank" rel="noopener noreferrer">Say hello <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+  <script src="js/theme.js"></script>
+  <script src="js/contact-storage.js"></script>
+</body>
+</html>
